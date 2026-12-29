@@ -1,0 +1,24 @@
+{
+  "name": "greenimpact-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "db:start": "node scripts/ensure-postgres.js",
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed.js --force",
+    "test": "node test/e2e.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^10.6.10",
+    "pg": "^8.23.1",
+    "uuid": "^11.0.5"
+  }
+}

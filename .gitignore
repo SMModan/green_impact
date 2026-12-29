@@ -1,0 +1,13 @@
+node_modules/
+dist/
+server/data/
+server/uploads/*
+!server/uploads/.gitkeep
+.env
+.research/
+old_project/
+deploy-backup/
+*.log
+*.stackdump
+.DS_Store
+client/dist/
