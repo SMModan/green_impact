@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" role="img" aria-label="Najd Native Nurseries">
+  <rect width="128" height="128" rx="28" fill="#0f6b3c"/>
+  <path d="M64 86c0-18 10-30 24-36-2 16-10 26-24 32zm0 0c0-18-10-30-24-36 2 16 10 26 24 32z" fill="#d7f3e3"/><rect x="61" y="84" width="6" height="18" rx="2" fill="#d7f3e3"/>
+  <text x="64" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">NN</text>
+</svg>

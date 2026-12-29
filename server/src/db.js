@@ -32,9 +32,13 @@ pg.types.setTypeParser(1184, (value) => value);
 
 await ensurePostgres();
 
+const databaseUrl = process.env.DATABASE_URL || '';
+const renderDatabase = /render\.com|dpg-/.test(databaseUrl);
+
 export const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL,
-  max: 10
+  connectionString: databaseUrl,
+  max: 10,
+  ssl: renderDatabase ? { rejectUnauthorized: false } : undefined
 });
 
 function rewriteSql(sql) {

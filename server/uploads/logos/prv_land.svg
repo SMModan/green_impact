@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" role="img" aria-label="Green Cover Contracting">
+  <rect width="128" height="128" rx="28" fill="#1f5f3a"/>
+  <path d="M28 92 52 52l16 22 12-16 20 34H28z" fill="#f3e2b3"/>
+  <text x="64" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">GC</text>
+</svg>
