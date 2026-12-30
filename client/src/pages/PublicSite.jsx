@@ -82,7 +82,10 @@ function Header() {
               onMouseEnter={() => { setDismissed(false); setMenu(group.to); }}
               onMouseLeave={() => { setMenu(''); setDismissed(false); }}
             >
-              <NavLink to={group.to} end onClick={closeMenus}>{tx(group.label)} <ChevronDown size={14} /></NavLink>
+              <NavLink to={group.to} end onClick={closeMenus}>
+                <span className="portal-nav-label">{tx(group.label)}</span>
+                <ChevronDown size={14} className="portal-nav-chevron" aria-hidden />
+              </NavLink>
               <div className="portal-nav-dropdown">
                 {(group.items || []).map((item) => <Link key={item.to} to={item.to} onClick={closeMenus}>{tx(item.label)}</Link>)}
               </div>
